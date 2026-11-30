@@ -1,0 +1,18 @@
+{
+    "id": 63775846,
+    "name": "Forbidden Isle",
+    "author": "Sillow",
+    "creators": ["Sillow"],
+    "verifier": "rapid",
+    "verification": "https://youtu.be/bWdI3M14krM",
+    "percentToQualify": "25",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Nutbasta",
+            "link": "https://youtu.be/diV0fe24tb8",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
