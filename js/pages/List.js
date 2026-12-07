@@ -121,7 +121,7 @@ export default {
                         2P levels must be completed with a friend.
                     </p>
                     <p>
-                        hi
+                        Records above top 150 need to be submitted to pointercrate.
                     </p>
                 </div>
             </div>
