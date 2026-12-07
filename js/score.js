@@ -15,9 +15,6 @@ export function score(rank, percent, minPercent, maxRank = 76) {
     if (rank > maxRank) {
         return 0;
     }
-    if (rank > 75 && percent < 25) {
-        return 0;
-    }
 
     // Smoother curve: Adjust the exponent (e.g., 1.5 or 2) to change how fast points drop off.
     // Higher exponent = holds higher points longer before dropping near the end.
