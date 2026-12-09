@@ -1,0 +1,23 @@
+{
+    "id": 88421468,
+    "name": "AKIRA",
+    "author": "eridani",
+    "creators": ["eridani, Denni"],
+    "verifier": "rapid",
+    "verification": "https://youtu.be/rd16tx0MyUU",
+    "percentToQualify": "25",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "cosmicsj",
+            "percent": 100,
+            "link": "https://youtu.be/4aGFrj0M_GU",
+            "hz": 240
+        },
+        {
+            "user": "Nutbasta",
+            "percent": 79,
+            "hz": 240
+        }
+    ]
+}
