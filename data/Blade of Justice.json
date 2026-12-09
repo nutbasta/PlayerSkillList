@@ -1,0 +1,30 @@
+{
+    "id": 35448603,
+    "name": "Blade of Justice",
+    "author": "Manix648",
+    "creators": ["LazerBlitz, Panman, Manix648"],
+    "verifier": "Surge",
+    "verification": "https://youtu.be/xR9Wc0H2EjM",
+    "percentToQualify": "25",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "cosmicsj",
+            "link": "https://youtu.be/-KtFogwK5Sw",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Destroy19",
+            "link": "https://youtu.be/sVmc32_UT7o",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Nutbasta",
+            "link": "https://youtu.be/TFRyyqwgEu8",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
