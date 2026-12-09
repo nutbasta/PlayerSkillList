@@ -12,6 +12,11 @@
             "user": "noly",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Nutbasta",
+            "percent": 26,
+            "hz": 240
         }
     ]
 }
