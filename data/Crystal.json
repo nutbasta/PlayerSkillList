@@ -8,5 +8,10 @@
     "percentToQualify": "25",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "Nutbasta",
+            "percent": 25,
+            "hz": 240
+        }
     ]
 }
