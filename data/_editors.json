@@ -16,12 +16,17 @@
     },
     {
         "role": "admin",
-        "name": "Zaphire64",
-        "link": "https://www.youtube.com/@The_Real_Zaphire64/videos"
+        "name": "upside",
+        "link": "https://www.youtube.com/@upsideGD"
     },
     {
         "role": "admin",
         "name": "Vxr",
         "link": "https://www.youtube.com/@vxrfr"
+    },
+    {
+        "role": "admin",
+        "name": "Zaphire64",
+        "link": "https://www.youtube.com/@The_Real_Zaphire64/videos"
     }
 ]
