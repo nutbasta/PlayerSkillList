@@ -7,5 +7,10 @@
     "verification": "https://youtu.be/mjGfYhvKOwY",
     "percentToQualify": "25",
     "records": [
+        {
+            "user": "Kuosk",
+            "percent": 66,
+            "hz": 240
+        }
     ]
 }
