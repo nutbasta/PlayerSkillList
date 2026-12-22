@@ -1,0 +1,30 @@
+{
+    "id": 20761188,
+    "name": "Allegiance",
+    "author": "nikroplays",
+    "creators": ["nikroplays"],
+    "verifier": "cosmicsj",
+    "verification": "https://youtu.be/XclKFsz3mtk",
+    "percentToQualify": "25",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Nutbasta",
+            "link": "https://youtu.be/YUbWWpwGHHw",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Destroy19",
+            "link": "https://youtu.be/9P1YgXCF0bM",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "LynelDestroyer",
+            "link": "https://youtu.be/mYNBEcQ8ULU",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
