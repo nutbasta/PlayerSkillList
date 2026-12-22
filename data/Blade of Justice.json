@@ -25,6 +25,11 @@
             "link": "https://youtu.be/TFRyyqwgEu8",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "upside",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
